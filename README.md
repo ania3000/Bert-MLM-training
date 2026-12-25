@@ -1,4 +1,6 @@
 # Code for BERT training on the MLM task
+The code in this repository was used to train the first BERT models for Ossetic (HuggingFace [1](https://huggingface.co/AlexeySorokin/ossbert-onc-unlab-from_multilingual-bs64-5epochs), [2](https://huggingface.co/AlexeySorokin/ossbert-onc-unlab-bs64-5epochs); [paper](https://arxiv.org/abs/2607.04895)).
+
 ## Installation
 ```bash
 git clone https://github.com/ania3000/Bert-MLM-training.git
@@ -21,3 +23,4 @@ python train.py \
     --eval_steps 200 \
     --save_steps 200 \
 ```
+
